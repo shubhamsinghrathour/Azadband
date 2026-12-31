@@ -1,0 +1,10 @@
+﻿# Robots.txt for Azad Band - Best Wedding Band in Lucknow
+User-agent: *
+Allow: /
+
+# Disallow private or temp files if any
+Disallow: /admin/
+Disallow: /*.json$
+
+# Canonical XML Sitemap
+Sitemap: https://azadbandlucknow.com/sitemap.xml
